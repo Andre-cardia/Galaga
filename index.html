@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Restaurante Italiano autêntico com pratos tradicionais e ambiente acolhedor">
+    <title>La Bella Italia - Restaurante Italiano</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>La Bella Italia</h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#menu" class="nav-link">Cardápio</a></li>
+                    <li><a href="#gallery" class="nav-link">Galeria</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h2 class="hero-title">Bem-vindo ao La Bella Italia</h2>
+                <p class="hero-subtitle">Sabores autênticos da Itália no coração da cidade</p>
+                <a href="#menu" class="btn btn-primary">Ver Cardápio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossa História</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Há mais de 30 anos, o <strong>La Bella Italia</strong> traz a verdadeira essência da culinária italiana para você. Fundado pela família Rossi, nosso restaurante é um pedacinho da Itália, onde cada prato é preparado com amor, tradição e os melhores ingredientes.</p>
+                    <p>Nossa missão é proporcionar uma experiência gastronômica única, combinando receitas tradicionais transmitidas por gerações com um ambiente acolhedor e familiar.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <div class="feature-icon">🍝</div>
+                            <h3>Receitas Tradicionais</h3>
+                            <p>Pratos autênticos da culinária italiana</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🌿</div>
+                            <h3>Ingredientes Frescos</h3>
+                            <p>Selecionados diariamente</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">👨‍🍳</div>
+                            <h3>Chefs Experientes</h3>
+                            <p>Equipe italiana qualificada</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nosso Cardápio</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Deliciosos pratos preparados com paixão</p>
+            </div>
+            <div class="menu-categories">
+                <button class="menu-tab active" data-category="all">Todos</button>
+                <button class="menu-tab" data-category="antipasti">Antipasti</button>
+                <button class="menu-tab" data-category="pasta">Massas</button>
+                <button class="menu-tab" data-category="pizza">Pizzas</button>
+                <button class="menu-tab" data-category="dolci">Sobremesas</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item" data-category="antipasti">
+                    <div class="menu-item-content">
+                        <h3>Bruschetta Caprese</h3>
+                        <p>Pão italiano tostado com tomate, manjericão, mussarela de búfala e azeite extra virgem</p>
+                        <span class="price">R$ 32,00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="antipasti">
+                    <div class="menu-item-content">
+                        <h3>Carpaccio di Manzo</h3>
+                        <p>Finas fatias de carne bovina crua com rúcula, parmesão e alcaparras</p>
+                        <span class="price">R$ 45,00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pasta">
+                    <div class="menu-item-content">
+                        <h3>Spaghetti Carbonara</h3>
+                        <p>Massa fresca com molho de ovos, bacon, parmesão e pimenta do reino</p>
+                        <span class="price">R$ 52,00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pasta">
+                    <div class="menu-item-content">
+                        <h3>Lasagna alla Bolognese</h3>
+                        <p>Camadas de massa fresca com molho bolonhesa, bechamel e queijos</p>
+                        <span class="price">R$ 58,00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pasta">
+                    <div class="menu-item-content">
+                        <h3>Fettuccine Alfredo</h3>
+                        <p>Massa fresca com molho cremoso de parmesão e manteiga italiana</p>
+                        <span class="price">R$ 48,00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-item-content">
+                        <h3>Pizza Margherita</h3>
+                        <p>Molho de tomate, mussarela de búfala, manjericão fresco e azeite</p>
+                        <span class="price">R$ 54,00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-item-content">
+                        <h3>Pizza Quattro Formaggi</h3>
+                        <p>Mussarela, gorgonzola, parmesão e provolone</p>
+                        <span class="price">R$ 62,00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="dolci">
+                    <div class="menu-item-content">
+                        <h3>Tiramisù</h3>
+                        <p>Clássica sobremesa italiana com café, mascarpone e cacau</p>
+                        <span class="price">R$ 28,00</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="dolci">
+                    <div class="menu-item-content">
+                        <h3>Panna Cotta</h3>
+                        <p>Creme italiano com calda de frutas vermelhas</p>
+                        <span class="price">R$ 25,00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeria</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Conheça nosso ambiente e pratos</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500') center/cover;">
+                    <div class="gallery-overlay">
+                        <p>Ambiente Acolhedor</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1595295333158-4742f28fbd85?w=500') center/cover;">
+                    <div class="gallery-overlay">
+                        <p>Pizzas Artesanais</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1612874742237-6526221588e3?w=500') center/cover;">
+                    <div class="gallery-overlay">
+                        <p>Massas Frescas</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=500') center/cover;">
+                    <div class="gallery-overlay">
+                        <p>Vinhos Selecionados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contato e Localização</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Endereço</h3>
+                            <p>Rua das Flores, 123<br>Centro - São Paulo, SP</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>(11) 3456-7890<br>(11) 98765-4321</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h3>Horário de Funcionamento</h3>
+                            <p>Terça a Domingo<br>12h às 15h - 19h às 23h</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contato@labellaitalia.com.br</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="reservation-form">
+                    <h3>Faça sua Reserva</h3>
+                    <form id="reservationForm">
+                        <input type="text" placeholder="Nome completo" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="tel" placeholder="Telefone" required>
+                        <input type="date" required>
+                        <input type="time" required>
+                        <select required>
+                            <option value="">Número de pessoas</option>
+                            <option value="1">1 pessoa</option>
+                            <option value="2">2 pessoas</option>
+                            <option value="3">3 pessoas</option>
+                            <option value="4">4 pessoas</option>
+                            <option value="5+">5+ pessoas</option>
+                        </select>
+                        <textarea placeholder="Observações" rows="3"></textarea>
+                        <button type="submit" class="btn btn-primary">Reservar Mesa</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>La Bella Italia</h3>
+                    <p>Sabores autênticos da Itália desde 1993</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#menu">Cardápio</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 La Bella Italia. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
